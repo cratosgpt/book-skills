@@ -1,0 +1,9 @@
+{
+  "name": "book-skills",
+  "description": "Nine software engineering skills inspired by well-known books: clean code, refactoring, architecture, design patterns, data, system design, TDD and legacy code.",
+  "version": "1.0.0",
+  "author": { "name": "cratosgpt", "url": "https://instagram.com/cratosgpt" },
+  "homepage": "https://github.com/cratosgpt/book-skills",
+  "repository": "https://github.com/cratosgpt/book-skills",
+  "license": "MIT"
+}
